@@ -1,5 +1,5 @@
 ### Background
-Deep Sea Dive is an interactive app that allows users to scroll and explore the depths of the oceans -- picking up exciting sea creature facts as well as seeing how different sea creatures compare in size to an average adult human!
+Deep Sea Dive is an interactive app that allows users to scroll and explore the depths of the oceans -- picking up exciting sea creature facts!
 
 ### Functionality & MVP
 With this Deep Sea Dive app, users will be able to:
